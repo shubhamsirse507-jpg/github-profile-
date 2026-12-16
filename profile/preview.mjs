@@ -64,8 +64,8 @@ function buildPreviewPage(readmeRaw) {
       cursor: pointer;
     }
     button.active {
-      background: #e1141a;
-      border-color: #ff5a5e;
+      background: #1a9e3f;
+      border-color: #5ce882;
       color: #fff;
       font-weight: 600;
     }

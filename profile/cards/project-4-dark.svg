@@ -54,28 +54,28 @@
   }
 }
   </style>
-  <rect x="0.5" y="0.5" width="629" height="213" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="213" rx="16" fill="#08120B" stroke="#182E1E" stroke-width="1"/>
   
-    <rect class="pop" style="animation-delay:0.08s" x="36" y="30" width="8" height="8" rx="2" fill="#9A1218"/><rect class="pop" style="animation-delay:0.14s" x="48" y="30" width="8" height="8" rx="2" fill="#E1141A"/><rect class="pop" style="animation-delay:0.20s" x="60" y="30" width="8" height="8" rx="2" fill="#FF5A5E"/>
-    <text class="txt fade" style="animation-delay:0.38s" x="36" y="66" font-size="21" font-weight="700" fill="#FBF3EC">query-lens</text>
+    <rect class="pop" style="animation-delay:0.08s" x="36" y="30" width="8" height="8" rx="2" fill="#1D7838"/><rect class="pop" style="animation-delay:0.14s" x="48" y="30" width="8" height="8" rx="2" fill="#26B84F"/><rect class="pop" style="animation-delay:0.20s" x="60" y="30" width="8" height="8" rx="2" fill="#5CE882"/>
+    <text class="txt fade" style="animation-delay:0.38s" x="36" y="66" font-size="21" font-weight="700" fill="#F0FAF2">query-lens</text>
     <g class="pop" style="animation-delay:0.2s">
-      <rect x="564" y="34" width="30" height="30" rx="7" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text class="txt" x="579" y="54" text-anchor="middle" font-size="15" fill="#FF5A5E">↗</text>
+      <rect x="564" y="34" width="30" height="30" rx="7" fill="#102116" stroke="#182E1E" stroke-width="1"/>
+      <text class="txt" x="579" y="54" text-anchor="middle" font-size="15" fill="#5CE882">↗</text>
     </g>
-    <text class="txt fade" style="animation-delay:0.24s" x="36" y="102" font-size="14" fill="#A98F8B">Visual SQL query plan analyzer and index advisor for</text><text class="txt fade" style="animation-delay:0.32s" x="36" y="126" font-size="14" fill="#A98F8B">Postgres.</text>
+    <text class="txt fade" style="animation-delay:0.24s" x="36" y="102" font-size="14" fill="#83A68B">Visual SQL query plan analyzer and index advisor for</text><text class="txt fade" style="animation-delay:0.32s" x="36" y="126" font-size="14" fill="#83A68B">Postgres.</text>
     <g class="fade" style="animation-delay:0.35s">
       <circle cx="42" cy="169" r="6" fill="#3572A5"/>
-      <text class="txt" x="56" y="174" font-size="13" fill="#FBF3EC">Python</text>
+      <text class="txt" x="56" y="174" font-size="13" fill="#F0FAF2">Python</text>
     </g>
     <g class="pop" style="animation-delay:0.32s">
-        <rect x="538" y="156" width="56" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text class="txt" x="566" y="173" text-anchor="middle" font-size="12" fill="#FBF3EC">Perf</text>
+        <rect x="538" y="156" width="56" height="26" rx="6" fill="#102116" stroke="#182E1E" stroke-width="1"/>
+        <text class="txt" x="566" y="173" text-anchor="middle" font-size="12" fill="#F0FAF2">Perf</text>
       </g><g class="pop" style="animation-delay:0.40s">
-        <rect x="482.5" y="156" width="47.5" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text class="txt" x="506.25" y="173" text-anchor="middle" font-size="12" fill="#FBF3EC">AST</text>
+        <rect x="482.5" y="156" width="47.5" height="26" rx="6" fill="#102116" stroke="#182E1E" stroke-width="1"/>
+        <text class="txt" x="506.25" y="173" text-anchor="middle" font-size="12" fill="#F0FAF2">AST</text>
       </g><g class="pop" style="animation-delay:0.48s">
-        <rect x="367.5" y="156" width="107" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text class="txt" x="421" y="173" text-anchor="middle" font-size="12" fill="#FBF3EC">PostgreSQL</text>
+        <rect x="367.5" y="156" width="107" height="26" rx="6" fill="#102116" stroke="#182E1E" stroke-width="1"/>
+        <text class="txt" x="421" y="173" text-anchor="middle" font-size="12" fill="#F0FAF2">PostgreSQL</text>
       </g>
   
 </svg>

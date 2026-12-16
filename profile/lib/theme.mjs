@@ -5,20 +5,38 @@ import crypto from 'node:crypto';
 
 export const DEFAULT_THEME = {
   light: {
-    card: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    secondary: '#7A5E5A',
-    squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10']
+    card: '#F3FAF4',
+    border: '#CFE6D3',
+    text: '#0B1E11',
+    secondary: '#4F7058',
+    squares: ['#E2EFE5', '#AEE5B8', '#5CC975', '#1A9E3F', '#0D6927']
   },
   dark: {
-    card: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    secondary: '#A98F8B',
-    squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E']
+    card: '#08120B',
+    border: '#182E1E',
+    text: '#F0FAF2',
+    secondary: '#83A68B',
+    squares: ['#102116', '#144623', '#1D7838', '#26B84F', '#5CE882']
   }
 };
+
+export function mixHex(hexA, hexB, t) {
+  const parse = (hex) => {
+    const clean = hex.replace('#', '');
+    return [
+      parseInt(clean.slice(0, 2), 16),
+      parseInt(clean.slice(2, 4), 16),
+      parseInt(clean.slice(4, 6), 16)
+    ];
+  };
+  const [r1, g1, b1] = parse(hexA);
+  const [r2, g2, b2] = parse(hexB);
+  const clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
+  const r = clamp(r1 + (r2 - r1) * t);
+  const g = clamp(g1 + (g2 - g1) * t);
+  const b = clamp(b1 + (b2 - b1) * t);
+  return `#${[r, g, b].map((v) => v.toString(16).padStart(2, '0')).join('')}`.toUpperCase();
+}
 
 export function getPalette(config, mode) {
   const base = DEFAULT_THEME[mode];
@@ -45,23 +63,23 @@ export function getPalette(config, mode) {
 export function getPortraitShades(palette) {
   if (palette.mode === 'light') {
     return [
-      '#FADDD7',
+      mixHex(palette.card, palette.squares[1], 0.65),
       palette.squares[1],
       palette.squares[2],
       palette.squares[3],
-      '#C20E14',
+      mixHex(palette.squares[3], palette.squares[4], 0.5),
       palette.squares[4],
-      '#4D0508'
+      mixHex(palette.squares[4], palette.text, 0.55)
     ];
   }
   return [
-    '#FFB8B4',
+    mixHex(palette.squares[4], palette.text, 0.55),
     palette.squares[4],
     palette.squares[3],
-    '#BE1319',
+    mixHex(palette.squares[2], palette.squares[3], 0.5),
     palette.squares[2],
     palette.squares[1],
-    '#3F090C'
+    mixHex(palette.squares[0], palette.squares[1], 0.45)
   ];
 }
 

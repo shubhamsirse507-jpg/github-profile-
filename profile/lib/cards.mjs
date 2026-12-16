@@ -9,6 +9,7 @@ import {
   escXml,
   getPalette,
   getPortraitShades,
+  mixHex,
   seededNoise,
   shortHash,
   wrapLines
@@ -170,9 +171,8 @@ export async function renderHeaderCard(config, mode, portraitGrid) {
 
       if (isLetter) {
         const colDelay = (0.35 + c * 0.032 + r * 0.012).toFixed(3);
-        const sweepPeak = mode === 'dark' ? '#FFD7D4' : '#FF7C80';
         const finalFill = palette.accent;
-        // Build inline keyframe animation using shared class + custom delay via CSS vars or classes
+        // Build inline keyframe animation using shared class + custom delay
         const bucket = Math.min(cols - 1, c);
         nameRects.push(
           `<rect class="nlit nl${bucket}" x="${rx}" y="${ry}" width="${nSize}" height="${nSize}" rx="3" fill="${finalFill}" style="--start-fill:${startColor};animation-delay:${colDelay}s"/>`
@@ -192,7 +192,9 @@ export async function renderHeaderCard(config, mode, portraitGrid) {
   const boldText = `${config.shortName}`;
   const fontCss = await buildEmbeddedFontCss({ regularText, boldText });
 
-  const sweepColor = mode === 'dark' ? '#FFD6D3' : '#FF7A7E';
+  const sweepColor = mode === 'dark'
+    ? mixHex(palette.accentBright, '#FFFFFF', 0.55)
+    : mixHex(palette.accent, palette.accentSoft, 0.35);
   const dimStart = palette.squares[1];
 
   let styleCss = `
@@ -744,7 +746,9 @@ export async function renderStreakCard(config, githubData, mode) {
 
       if (streakOrder !== undefined) {
         const delay = (1.6 + streakOrder * 0.075).toFixed(2);
-        const glowFill = mode === 'dark' ? '#FF7578' : '#E1141A';
+        const glowFill = mode === 'dark'
+          ? mixHex(palette.accentBright, '#FFFFFF', 0.2)
+          : palette.accent;
         graphRects.push(
           `<rect class="streak-sq" style="--base-fill:${baseFill};--glow-fill:${glowFill};animation-delay:${delay}s" x="${rx}" y="${ry}" width="${sq}" height="${sq}" rx="2.5" fill="${glowFill}" stroke="${palette.text}" stroke-width="0.8"/>`
         );
@@ -818,7 +822,9 @@ export async function renderStreakCard(config, githubData, mode) {
   `;
 
   const fontCss = await buildEmbeddedFontCss({ regularText, boldText });
-  const glowColor = mode === 'dark' ? '#FF7578' : '#E1141A';
+  const glowColor = mode === 'dark'
+    ? mixHex(palette.accentBright, '#FFFFFF', 0.2)
+    : palette.accent;
   const styleCss = `
     ${standardLoopCss(duration)}
     .streak-sq {

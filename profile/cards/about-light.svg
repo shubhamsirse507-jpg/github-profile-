@@ -66,37 +66,37 @@
   }
 }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="329" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="329" rx="16" fill="#F3FAF4" stroke="#CFE6D3" stroke-width="1"/>
   
-    <rect class="pop" style="animation-delay:0.00s" x="36" y="32" width="10" height="10" rx="2.5" fill="#F7C6BF"/><rect class="pop" style="animation-delay:0.06s" x="50" y="32" width="10" height="10" rx="2.5" fill="#F08A80"/><rect class="pop" style="animation-delay:0.12s" x="64" y="32" width="10" height="10" rx="2.5" fill="#E1141A"/><rect class="pop" style="animation-delay:0.18s" x="78" y="32" width="10" height="10" rx="2.5" fill="#9A0B10"/><text class="txt fade" style="animation-delay:0.16s" x="100" y="41" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7A5E5A">git log --graph --oneline</text><text class="txt fade" style="animation-delay:0.24s" x="1238" y="41" text-anchor="end" font-size="12" fill="#7A5E5A">4 commits</text>
-    <line class="branch-line" x1="58" y1="96" x2="58" y2="252" stroke="#F08A80" stroke-width="3" stroke-linecap="round"/>
+    <rect class="pop" style="animation-delay:0.00s" x="36" y="32" width="10" height="10" rx="2.5" fill="#AEE5B8"/><rect class="pop" style="animation-delay:0.06s" x="50" y="32" width="10" height="10" rx="2.5" fill="#5CC975"/><rect class="pop" style="animation-delay:0.12s" x="64" y="32" width="10" height="10" rx="2.5" fill="#1A9E3F"/><rect class="pop" style="animation-delay:0.18s" x="78" y="32" width="10" height="10" rx="2.5" fill="#0D6927"/><text class="txt fade" style="animation-delay:0.16s" x="100" y="41" font-size="13" font-weight="700" letter-spacing="1.2" fill="#4F7058">git log --graph --oneline</text><text class="txt fade" style="animation-delay:0.24s" x="1238" y="41" text-anchor="end" font-size="12" fill="#4F7058">4 commits</text>
+    <line class="branch-line" x1="58" y1="96" x2="58" y2="252" stroke="#5CC975" stroke-width="3" stroke-linecap="round"/>
     
-        <rect class="pop" style="animation-delay:0.25s" x="50" y="88" width="16" height="16" rx="4" fill="#E1141A" stroke="#FBF3EC" stroke-width="2"/>
-        <text class="txt fade" style="animation-delay:0.25s" x="86" y="100" font-size="15" font-weight="700" fill="#E1141A">e9abc98</text>
+        <rect class="pop" style="animation-delay:0.25s" x="50" y="88" width="16" height="16" rx="4" fill="#1A9E3F" stroke="#F3FAF4" stroke-width="2"/>
+        <text class="txt fade" style="animation-delay:0.25s" x="86" y="100" font-size="15" font-weight="700" fill="#1A9E3F">e9abc98</text>
         <g class="fade" style="animation-delay:0.25s">
-            <rect x="158" y="84" width="116" height="22" rx="6" fill="#F1E2DD" stroke="#F08A80" stroke-width="1"/>
-            <text class="txt" x="216" y="99" text-anchor="middle" font-size="12" font-weight="700" fill="#9A0B10">(HEAD -&gt; main)</text>
+            <rect x="158" y="84" width="116" height="22" rx="6" fill="#E2EFE5" stroke="#5CC975" stroke-width="1"/>
+            <text class="txt" x="216" y="99" text-anchor="middle" font-size="12" font-weight="700" fill="#0D6927">(HEAD -&gt; main)</text>
           </g>
-        <text class="txt fade" style="animation-delay:0.25s" x="286" y="100" font-size="16" fill="#1E0B0C">feat: animated pixel-grid GitHub profile cards</text>
-        <text class="txt fade" style="animation-delay:0.25s" x="1238" y="100" text-anchor="end" font-size="14" fill="#7A5E5A">today</text>
+        <text class="txt fade" style="animation-delay:0.25s" x="286" y="100" font-size="16" fill="#0B1E11">feat: animated pixel-grid GitHub profile cards</text>
+        <text class="txt fade" style="animation-delay:0.25s" x="1238" y="100" text-anchor="end" font-size="14" fill="#4F7058">today</text>
       
-        <rect class="pop" style="animation-delay:0.60s" x="52" y="142" width="12" height="12" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
-        <text class="txt fade" style="animation-delay:0.60s" x="86" y="152" font-size="15" font-weight="700" fill="#E1141A">60e8772</text>
+        <rect class="pop" style="animation-delay:0.60s" x="52" y="142" width="12" height="12" rx="3" fill="#5CC975" stroke="#F3FAF4" stroke-width="2"/>
+        <text class="txt fade" style="animation-delay:0.60s" x="86" y="152" font-size="15" font-weight="700" fill="#1A9E3F">60e8772</text>
         
-        <text class="txt fade" style="animation-delay:0.60s" x="162" y="152" font-size="16" fill="#1E0B0C">learn: SVG keyframes, font subsetting &amp; shader math</text>
-        <text class="txt fade" style="animation-delay:0.60s" x="1238" y="152" text-anchor="end" font-size="14" fill="#7A5E5A">this week</text>
+        <text class="txt fade" style="animation-delay:0.60s" x="162" y="152" font-size="16" fill="#0B1E11">learn: SVG keyframes, font subsetting &amp; shader math</text>
+        <text class="txt fade" style="animation-delay:0.60s" x="1238" y="152" text-anchor="end" font-size="14" fill="#4F7058">this week</text>
       
-        <rect class="pop" style="animation-delay:0.95s" x="52" y="194" width="12" height="12" rx="3" fill="#F7C6BF" stroke="#FBF3EC" stroke-width="2"/>
-        <text class="txt fade" style="animation-delay:0.95s" x="86" y="204" font-size="15" font-weight="700" fill="#E1141A">ebaebc5</text>
+        <rect class="pop" style="animation-delay:0.95s" x="52" y="194" width="12" height="12" rx="3" fill="#AEE5B8" stroke="#F3FAF4" stroke-width="2"/>
+        <text class="txt fade" style="animation-delay:0.95s" x="86" y="204" font-size="15" font-weight="700" fill="#1A9E3F">ebaebc5</text>
         
-        <text class="txt fade" style="animation-delay:0.95s" x="162" y="204" font-size="16" fill="#1E0B0C">ship: real-time collaborative canvas &amp; API engine</text>
-        <text class="txt fade" style="animation-delay:0.95s" x="1238" y="204" text-anchor="end" font-size="14" fill="#7A5E5A">last month</text>
+        <text class="txt fade" style="animation-delay:0.95s" x="162" y="204" font-size="16" fill="#0B1E11">ship: real-time collaborative canvas &amp; API engine</text>
+        <text class="txt fade" style="animation-delay:0.95s" x="1238" y="204" text-anchor="end" font-size="14" fill="#4F7058">last month</text>
       
-        <rect class="pop" style="animation-delay:1.30s" x="52" y="246" width="12" height="12" rx="3" fill="#F7C6BF" stroke="#FBF3EC" stroke-width="2"/>
-        <text class="txt fade" style="animation-delay:1.30s" x="86" y="256" font-size="15" font-weight="700" fill="#E1141A">b98abca</text>
+        <rect class="pop" style="animation-delay:1.30s" x="52" y="246" width="12" height="12" rx="3" fill="#AEE5B8" stroke="#F3FAF4" stroke-width="2"/>
+        <text class="txt fade" style="animation-delay:1.30s" x="86" y="256" font-size="15" font-weight="700" fill="#1A9E3F">b98abca</text>
         
-        <text class="txt fade" style="animation-delay:1.30s" x="162" y="256" font-size="16" fill="#1E0B0C">init: started building full-stack apps on the web</text>
-        <text class="txt fade" style="animation-delay:1.30s" x="1238" y="256" text-anchor="end" font-size="14" fill="#7A5E5A">2024</text>
+        <text class="txt fade" style="animation-delay:1.30s" x="162" y="256" font-size="16" fill="#0B1E11">init: started building full-stack apps on the web</text>
+        <text class="txt fade" style="animation-delay:1.30s" x="1238" y="256" text-anchor="end" font-size="14" fill="#4F7058">2024</text>
       
   
 </svg>

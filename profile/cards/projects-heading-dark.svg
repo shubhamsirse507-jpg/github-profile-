@@ -54,8 +54,8 @@
   }
 }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="73" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="73" rx="16" fill="#08120B" stroke="#182E1E" stroke-width="1"/>
   
-    <rect class="pop" style="animation-delay:0.00s" x="36" y="31" width="10" height="10" rx="2.5" fill="#5A0D12"/><rect class="pop" style="animation-delay:0.06s" x="50" y="31" width="10" height="10" rx="2.5" fill="#9A1218"/><rect class="pop" style="animation-delay:0.12s" x="64" y="31" width="10" height="10" rx="2.5" fill="#E1141A"/><rect class="pop" style="animation-delay:0.18s" x="78" y="31" width="10" height="10" rx="2.5" fill="#FF5A5E"/><text class="txt fade" style="animation-delay:0.16s" x="100" y="40" font-size="13" font-weight="700" letter-spacing="1.2" fill="#A98F8B">FEATURED PROJECTS</text><text class="txt fade" style="animation-delay:0.24s" x="1244" y="40" text-anchor="end" font-size="12" fill="#A98F8B">Click any card below to view repository</text>
+    <rect class="pop" style="animation-delay:0.00s" x="36" y="31" width="10" height="10" rx="2.5" fill="#144623"/><rect class="pop" style="animation-delay:0.06s" x="50" y="31" width="10" height="10" rx="2.5" fill="#1D7838"/><rect class="pop" style="animation-delay:0.12s" x="64" y="31" width="10" height="10" rx="2.5" fill="#26B84F"/><rect class="pop" style="animation-delay:0.18s" x="78" y="31" width="10" height="10" rx="2.5" fill="#5CE882"/><text class="txt fade" style="animation-delay:0.16s" x="100" y="40" font-size="13" font-weight="700" letter-spacing="1.2" fill="#83A68B">FEATURED PROJECTS</text><text class="txt fade" style="animation-delay:0.24s" x="1244" y="40" text-anchor="end" font-size="12" fill="#83A68B">Click any card below to view repository</text>
   
 </svg>
