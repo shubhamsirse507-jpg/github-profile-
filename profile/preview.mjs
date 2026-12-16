@@ -10,7 +10,7 @@ const PORT = Number(process.env.PORT || 4173);
 
 function buildThemeColumn(readmeHtml, mode) {
   const replaced = readmeHtml.replace(
-    /<picture>\s*<source[^>]*>\s*<source[^>]*>\s*<img([^>]*?)src="([^"]+)-light\.svg"([^>]*?)\/>\s*<\/picture>/g,
+    /<picture>\s*<source[^>]*>\s*<source[^>]*>\s*<img([^>]*?)src="(?:https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/cards\/)?([^"]+)-light\.svg"([^>]*?)\/>\s*<\/picture>/g,
     `<img$1src="/$2-${mode}.svg"$3/>`
   );
   return replaced;

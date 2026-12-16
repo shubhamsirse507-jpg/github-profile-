@@ -24,14 +24,16 @@ async function loadGitHubData(username) {
   }
 }
 
-function pictureTag({ baseName, alt, width }) {
-  const light = `profile/cards/${baseName}-light.svg`;
-  const dark = `profile/cards/${baseName}-dark.svg`;
+function pictureTag({ baseName, alt, width, config }) {
+  const repo = config.repo || 'github-profile-';
+  const base = `https://raw.githubusercontent.com/${config.username}/${repo}/cards/profile/cards`;
+  const light = `${base}/${baseName}-light.svg`;
+  const dark = `${base}/${baseName}-dark.svg`;
   return `<picture><source media="(prefers-color-scheme: dark)" srcset="${dark}" /><source media="(prefers-color-scheme: light)" srcset="${light}" /><img alt="${escXml(alt)}" src="${light}" width="${width}" /></picture>`;
 }
 
-function linkedPicture({ baseName, alt, width, href }) {
-  return `<a href="${escXml(href)}">${pictureTag({ baseName, alt, width })}</a>`;
+function linkedPicture({ baseName, alt, width, href, config }) {
+  return `<a href="${escXml(href)}">${pictureTag({ baseName, alt, width, config })}</a>`;
 }
 
 function buildReadme(config, githubData) {
@@ -45,41 +47,48 @@ function buildReadme(config, githubData) {
     pictureTag({
       baseName: 'header',
       alt: `${config.fullName} — ${config.role} in ${config.location}`,
-      width: '100%'
+      width: '100%',
+      config
     }),
     '',
     pictureTag({
       baseName: 'about',
       alt: 'About me as git log commits',
-      width: '100%'
+      width: '100%',
+      config
     }),
     '',
     pictureTag({
       baseName: 'stack',
       alt: `Tech stack: ${config.stack.map((s) => s.name).join(', ')}`,
-      width: '100%'
+      width: '100%',
+      config
     }),
     '',
     `<p align="center">${pictureTag({
       baseName: 'stats',
       alt: `GitHub stats: commits, PRs, issues, stars, and repos${sampleNote}`,
-      width: '49%'
+      width: '49%',
+      config
     })} ${pictureTag({
       baseName: 'languages',
       alt: `Top programming languages 10x10 breakdown${sampleNote}`,
-      width: '49%'
+      width: '49%',
+      config
     })}</p>`,
     '',
     pictureTag({
       baseName: 'streak',
       alt: `Full year contribution graph and longest streak${sampleNote}`,
-      width: '100%'
+      width: '100%',
+      config
     }),
     '',
     pictureTag({
       baseName: 'projects-heading',
       alt: 'Featured projects heading',
-      width: '100%'
+      width: '100%',
+      config
     }),
     ''
   ];
@@ -90,7 +99,8 @@ function buildReadme(config, githubData) {
         baseName: `project-${i + offset + 1}`,
         alt: `${proj.name}: ${proj.description}`,
         width: '49%',
-        href: proj.url
+        href: proj.url,
+        config
       })
     );
     lines.push(`<p align="center">${pair.join(' ')}</p>`, '');
@@ -101,7 +111,8 @@ function buildReadme(config, githubData) {
       baseName: `link-${idx + 1}`,
       alt: `${link.name}: ${link.handle}`,
       width: '23%',
-      href: link.url
+      href: link.url,
+      config
     })
   );
   lines.push(`<p align="center">${linkItems.join(' ')}</p>`, '');
@@ -110,7 +121,8 @@ function buildReadme(config, githubData) {
     pictureTag({
       baseName: 'footer',
       alt: 'git push origin main — Everything up-to-date',
-      width: '100%'
+      width: '100%',
+      config
     }),
     '',
     '</div>',
@@ -127,6 +139,14 @@ async function main() {
 
   const cards = await renderAllCards(config, githubData);
   await fs.mkdir(CARDS_DIR, { recursive: true });
+
+  const expectedFiles = new Set(cards.map((c) => c.file));
+  const existingFiles = await fs.readdir(CARDS_DIR);
+  for (const file of existingFiles) {
+    if (file.endsWith('.svg') && !expectedFiles.has(file)) {
+      await fs.unlink(path.join(CARDS_DIR, file));
+    }
+  }
 
   for (const card of cards) {
     await fs.writeFile(path.join(CARDS_DIR, card.file), card.svg, 'utf8');
